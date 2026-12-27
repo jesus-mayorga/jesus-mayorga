@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 150">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 230">
   <!-- Para cambiar los proyectos, abre editar_proyectos.py -->
-  <metadata id="projects">[]</metadata>
+  <metadata id="projects">[{"nombre": "lumi", "estado": "paused", "progreso": 5, "siguiente": "New features and refactoring"}]</metadata>
   <style>
     text { font-family: "JetBrains Mono", Consolas, monospace; font-weight: 700; }
     .title { fill: #a8d090; font-size: 20px; }
@@ -30,4 +30,19 @@
     <text x="812" y="82">NEXT STEP</text>
   </g>
   <path class="frame" d="M58 99H942"/>
+  <g transform="translate(0 0)">
+    <text class="value" x="58" y="133">lumi</text>
+    <g class="paused">
+      <circle class="status" cx="311" cy="127" r="5"/>
+      <circle cx="311" cy="127" r="9" fill="none" stroke="currentColor" opacity=".45"/>
+      <text class="value status" x="329" y="133">PAUSED</text>
+    </g>
+    <path class="frame" d="M508 126h194M508 122v8M702 122v8"/>
+    <path class="track" transform="translate(508 126)" d="M4.5 0H189.5"/>
+    <path class="done" transform="translate(508 126)" d="M4.5 0H11.5"/>
+    <text class="muted" x="716" y="131">5%</text>
+    <text class="value" x="812" y="133">New features</text>
+    <text class="value" x="812" y="153">and</text>
+    <text class="value" x="812" y="173">refactoring</text>
+  </g>
 </svg>
