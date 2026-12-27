@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 $height">
+  <!-- Para cambiar los proyectos, abre editor/Editar proyectos.pyw -->
+  <metadata id="projects">$data</metadata>
+  <style>
+    text { font-family: "JetBrains Mono", Consolas, monospace; font-weight: 700; }
+    .title { fill: #a8d090; font-size: 20px; }
+    .label { fill: #78a870; font-size: 13px; letter-spacing: 1px; }
+    .value { fill: #c6d8c3; font-size: 16px; }
+    .muted { fill: #78a870; font-size: 14px; }
+    .active { color: #8dbc7e; }
+    .second { color: #d6b85a; }
+    .paused { color: #d27070; }
+    .status { fill: currentColor; }
+    .accent { fill: none; stroke: #5f9368; stroke-width: 2; }
+    .frame { fill: none; stroke: #456c4c; }
+    .track, .done { fill: none; stroke: #78a870; stroke-dasharray: 14 5; }
+    .track { opacity: .35; }
+    .done { stroke: #a8d090; stroke-width: 2; }
+  </style>
+  <path class="accent" d="M18 32V14H246"/>
+  <svg y="100%" width="1000" height="1" overflow="visible">
+    <path class="accent" d="M754-14H982V-32"/>
+  </svg>
+  <circle cx="42" cy="34" r="4" fill="#a8d090"/>
+  <text class="title" x="58" y="41">WORKING ON PROJECTS</text>
+  <g class="label">
+    <text x="58" y="82">PROJECT</text>
+    <text x="307" y="82">STATUS</text>
+    <text x="508" y="82">PROGRESS</text>
+    <text x="812" y="82">NEXT STEP</text>
+  </g>
+  <path class="frame" d="M58 99H942"/>
+$rows</svg>
