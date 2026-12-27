@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 150" xmlns:c2pa="http://c2pa.org/manifest">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 160" xmlns:c2pa="http://c2pa.org/manifest">
   <style>
     text { font-family: "JetBrains Mono", Consolas, monospace; font-weight: 700; }
     .title { fill: #a8d090; font-size: 20px; }
@@ -28,19 +28,35 @@
     <text x="812" y="82">NEXT STEP</text>
   </g>
   <path class="frame" d="M58 99H942"/>
+  
+  <g transform="translate(0 0)">
+    <text class="value" x="58" y="133">lumi</text>
+    <g class="paused">
+      <circle class="status" cx="311" cy="127" r="5"/>
+      <circle cx="311" cy="127" r="9" fill="none" stroke="currentColor" opacity=".45"/>
+      <text class="value status" x="329" y="133">PAUSED</text>
+    </g>
+    <path class="frame" d="M508 126h194M508 122v8M702 122v8"/>
+    <path class="track" transform="translate(508 126)" d="M4.5 0H189.5"/>
+    <path class="done" transform="translate(508 126)" d="M4.5 0H6.5"/>
+    <text class="muted" x="716" y="131">1%</text>
+    <text class="value" x="812" y="133">Refactor</text>
+  </g>
 </svg>
 
 <!--
-  NUEVO PROYECTO: copia el bloque <g>...</g> y pégalo FUERA de este comentario,
-  justo antes de </svg>.
+  NUEVO PROYECTO: copia el bloque <g>...</g> de abajo y pégalo FUERA de este
+  comentario, justo antes del último </svg>.
 
   1. translate(0 Y): 0, 40, 80... (suma 40 por cada proyecto)
-  2. viewBox: la altura es 150 + 40 por cada proyecto (1 = 190, 2 = 230)
+  2. viewBox: altura = 160 + 40 por cada proyecto adicional
+     (1 = 160, 2 = 200, 3 = 240)
   3. Estado: active (ACTIVE), second (SECOND PRIORITY), paused (PAUSED)
   4. Progreso: en la línea "done", H = 19 * (porcentaje / 10) - 0.5
-     30% = 56.5, 50% = 94.5, 100% = 189.5 (para 0%, borra la línea)
+     30% = 56.5, 50% = 94.5, 100% = 189.5
+     Para 1% o 2% usa H6.5; para 0% borra la línea.
 
-  <g transform="translate(0 0)">
+  <g transform="translate(0 40)">
     <text class="value" x="58" y="133">nombre</text>
     <g class="active">
       <circle class="status" cx="311" cy="127" r="5"/>
